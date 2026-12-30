@@ -107,6 +107,7 @@ MCP (Model Context Protocol) servers extend Claude Code with external tools and 
 - [GitHub MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/github) - Extended GitHub operations beyond the CLI.
 - [Linear MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/linear) - Issue tracking integration.
 - [Sentry MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/sentry) - Error monitoring integration.
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Inspect a model response through the NeoMundi measurement API and read the provenance of each returned signal.
 
 ### Design & Media
 
